@@ -20,7 +20,7 @@ A 2D card-matching puzzle game built with Unity. Flip cards, find matching pairs
 
 1. Clone the repository:
    ```bash
-   git clone <repo-url>
+   git clone https://github.com/AurtherRod/Matching-Puzzel-Game.git
    ```
 2. Open Unity Hub, choose **Add project from disk**, and select the cloned folder.
 3. Open it with Unity 6000.3.2f1. Unity restores the packages automatically.
